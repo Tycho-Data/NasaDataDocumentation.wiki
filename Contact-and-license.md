@@ -1,4 +1,8 @@
+[Home](Home) / Contact and license
+
 # Contact and license
+
+> How to reach us and how the project is licensed.
 
 ## Contact
 

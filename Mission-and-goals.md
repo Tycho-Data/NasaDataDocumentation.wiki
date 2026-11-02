@@ -1,4 +1,8 @@
+[Home](Home) / Mission and goals
+
 # Mission and goals
+
+> Why Tycho Data exists and where it is heading.
 
 ## Mission
 

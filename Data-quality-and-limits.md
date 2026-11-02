@@ -1,6 +1,8 @@
+[Home](Home) / Data quality and limits
+
 # Data quality and limits
 
-We want you to know what the data is and what it is not.
+> What the data is, and what it is not.
 
 ## Things to keep in mind
 
@@ -24,4 +26,5 @@ If something looks wrong, open an issue with the request you made and what you e
 
 ## Disclaimer
 
-Tycho Data is not endorsed by or affiliated with NASA. The service is provided as is.
+> [!WARNING]
+> Tycho Data is not endorsed by or affiliated with NASA. Derived fields are not an official impact risk assessment. The service is provided as is.

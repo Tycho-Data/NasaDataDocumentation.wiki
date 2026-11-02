@@ -1,4 +1,8 @@
+[Home](Home) / Examples
+
 # Examples
+
+> Copy-ready requests and responses.
 
 Sample values are for illustration.
 

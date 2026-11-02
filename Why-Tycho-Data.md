@@ -1,4 +1,8 @@
+[Home](Home) / Why Tycho Data
+
 # Why Tycho Data
+
+> What you save by not building it yourself.
 
 You can call NASA directly. Here is what you would take on if you did.
 

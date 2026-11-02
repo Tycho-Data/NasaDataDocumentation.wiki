@@ -1,6 +1,11 @@
+[Home](Home) / Roadmap
+
 # Roadmap
 
-This page is our plan. Timelines are targets and may change as we learn from users. Items are goals, not commitments.
+> Our plan for the coming weeks, months and years.
+
+> [!IMPORTANT]
+> Timelines are targets and may change as we learn from users. Items are goals, not commitments.
 
 ## Now (live)
 

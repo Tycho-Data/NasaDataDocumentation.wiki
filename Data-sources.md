@@ -1,6 +1,10 @@
+[Home](Home) / Data sources
+
 # Data sources
 
-Everything Tycho Data serves today is derived from two public NASA services. Nothing is invented. We clean, combine and serve what they publish.
+> Exactly which public services we pull from.
+
+Everything Tycho Data serves today is derived from two public NASA services. Nothing is invented: we clean, combine and serve what they publish.
 
 | Source | What we call | What we use it for |
 | --- | --- | --- |

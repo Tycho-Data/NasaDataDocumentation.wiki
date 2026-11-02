@@ -1,4 +1,8 @@
+[Home](Home) / Endpoint reference
+
 # Endpoint reference
+
+> All endpoints under `/v1` at a glance.
 
 All endpoints are under `/v1`. Interactive documentation: `/v1/docs`.
 

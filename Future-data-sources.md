@@ -1,6 +1,11 @@
+[Home](Home) / Future data sources
+
 # Future data sources
 
-Datasets we are looking at for the API. None of these are promised. They are candidates, and order will follow demand.
+> Datasets we are evaluating for the API.
+
+> [!NOTE]
+> These are candidates, not promises. The order will follow demand.
 
 ## Space weather and the Sun
 

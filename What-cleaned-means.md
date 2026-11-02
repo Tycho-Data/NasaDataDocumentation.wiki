@@ -1,4 +1,8 @@
+[Home](Home) / What cleaned means
+
 # What cleaned means
+
+> What we change in raw data, and why.
 
 Raw public APIs are accurate but inconvenient. This is what we do to make them pleasant.
 
